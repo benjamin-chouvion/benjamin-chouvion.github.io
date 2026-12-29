@@ -1,0 +1,61 @@
+<!doctype html>
+{% assign lang = page.lang | default: "fr" %}{% assign ui = site.data.ui[lang] %}
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} - {{ site.title }}</title>
+  <meta name="description" content="{{ ui.role }}">
+  {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% for p in site.pages %}{% if p.ref == page.ref and p.lang %}<link rel="alternate" hreflang="{{ p.lang }}" href="{{ p.url | absolute_url }}">{% endif %}{% endfor %}
+  <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#contenu">{{ ui.skip }}</a>
+  <header class="bar">
+    <a class="brand" href="{% if lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{{ site.title }}</a>
+    <nav aria-label="{{ ui.menu }}">
+      {% for item in ui.nav %}<a href="{{ item.url | relative_url }}"{% if item.ref == page.ref %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+    </nav>
+    <div class="tools">
+      {% for p in site.pages %}{% if p.ref == page.ref and p.lang and p.lang != lang %}<a class="tool" href="{{ p.url | relative_url }}" hreflang="{{ p.lang }}" lang="{{ p.lang }}">{{ ui.other }}</a>{% endif %}{% endfor %}
+      <button type="button" class="tool" id="theme" data-light="{{ ui.light }}" data-dark="{{ ui.dark }}">{{ ui.dark }}</button>
+    </div>
+  </header>
+
+  {% if page.ref == "home" %}
+  <div class="banner">
+    <img src="{{ '/images/placedarmes.jpg' | relative_url }}" alt="{{ ui.campus }}">
+    <span class="credit">© Armée de l'air</span>
+  </div>
+  <main id="contenu" class="home">
+    <aside><img class="portrait" src="{{ '/images/people/profile.png' | relative_url }}" alt="{{ ui.portrait }}"></aside>
+    <div class="prose"><h1>{{ ui.role }}</h1>{{ content }}</div>
+  </main>
+  {% else %}
+  <div class="title"><div class="wrap"><h1>{{ page.heading | default: page.title }}</h1></div></div>
+  <main id="contenu" class="wrap prose">{{ content }}</main>
+  {% endif %}
+
+  <footer>
+    <a href="mailto:{{ site.author.email }}">{{ ui.email }}</a>
+    <a href="{{ site.author.uri }}">CV HAL</a>
+    <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+    <a href="{{ site.author.orcid }}">ORCID</a>
+    <a href="{{ site.author.scopus }}">Scopus</a>
+    <span>{{ ui.school }} · Salon-de-Provence</span>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

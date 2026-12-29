@@ -1,0 +1,15 @@
+{% assign lang = page.lang | default: "fr" %}
+<div class="grid">
+{% for e in site.data.portfolio %}
+<article class="card">
+  <div class="media">
+  {% for im in e.images %}<a href="{{ im | relative_url }}"><img src="{{ im | relative_url }}" alt="{{ e.text[lang] | strip_html | escape }}" loading="lazy"></a>{% endfor %}
+  </div>
+  <div class="body">
+    <h2>{{ e.date[lang] }}</h2>
+    <p>{{ e.text[lang] }}{% for d in e.doi %} {% include doi-icon.html url=d %}{% endfor %}</p>
+    {% if e.note %}<p class="note">{{ e.note[lang] }}</p>{% endif %}
+  </div>
+</article>
+{% endfor %}
+</div>

@@ -1,0 +1,60 @@
+fr:
+  role: Maître de conférences (HDR) en dynamique des structures
+  nav:
+  - ref: home
+    url: /
+    title: Accueil
+  - ref: bio
+    url: /mini-bio/
+    title: Mini-bio
+  - ref: pubs
+    url: /publications/
+    title: Publications
+  - ref: sup
+    url: /encadrement/
+    title: Encadrement
+  - ref: port
+    url: /portfolio/
+    title: Portfolio
+  - ref: opp
+    url: /opportunites/
+    title: Opportunités
+  menu: Menu principal
+  skip: Aller au contenu
+  other: EN
+  light: Mode clair
+  dark: Mode sombre
+  email: Courriel
+  school: École de l'Air et de l'Espace
+  campus: École de l'Air et de l'Espace, Salon-de-Provence
+  portrait: Portrait de Benjamin Chouvion
+en:
+  role: Associate Professor (HDR) in structural dynamics
+  nav:
+  - ref: home
+    url: /en/
+    title: Home
+  - ref: bio
+    url: /en/short-bio/
+    title: Short bio
+  - ref: pubs
+    url: /en/publications/
+    title: Publications
+  - ref: sup
+    url: /en/supervision/
+    title: Supervision
+  - ref: port
+    url: /en/portfolio/
+    title: Portfolio
+  - ref: opp
+    url: /en/opportunities/
+    title: Opportunities
+  menu: Main menu
+  skip: Skip to content
+  other: FR
+  light: Light mode
+  dark: Dark mode
+  email: Email
+  school: French Air and Space Force Academy
+  campus: French Air and Space Force Academy, Salon-de-Provence
+  portrait: Portrait of Benjamin Chouvion
