@@ -78,3 +78,4 @@ footer a { color:#fff; } footer span { margin-left:auto; }
   .heading { gap:10px; }
 }
 @media (max-width:360px){ .bar { padding:8px 10px; column-gap:8px; } .brand { font-size:15px; } .tools { gap:4px; } .tool { font-size:11px; padding:3px 6px; } }
+.title .anim { margin-left:auto; }
