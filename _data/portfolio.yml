@@ -1,0 +1,140 @@
+- date:
+    fr: Mars 2026
+    en: March 2026
+  images:
+  - /images/AH_rotor.gif
+  text:
+    fr: Modèle simplifié d’hélicoptère tripale illustrant la résonance sol due au couplage entre la précession de la structure et le mode de traînée des pales.
+    en: Simplified model of a three-bladed helicopter illustrating ground resonance, caused by the coupling between structural precession and the blade lead-lag mode.
+  note:
+    fr: Thèse Paul Pinel de Golleville, financée par Airbus Helicopters
+    en: PhD thesis of Paul Pinel de Golleville, funded by Airbus Helicopters
+- date:
+    fr: Décembre 2025
+    en: December 2025
+  images:
+  - /images/animation_kiwin.gif
+  text:
+    fr: Simulation de la dynamique du vol d’un kite piloté par la commande des lignes d’attache, avec prise en compte des effets géométriques non-linéaires
+    en: Flight dynamics simulation of a kite steered through its tether lines, including geometric nonlinearities
+  note:
+    fr: Postdoctorat Marguerite de La Bigne
+    en: Postdoc of Marguerite de La Bigne
+- date:
+    fr: Octobre 2025
+    en: October 2025
+  images:
+  - /images/coflap.png
+  text:
+    fr: Atténuation des vibrations induites par une instabilité de flottement grâce à l’ajout d’un volet non linéaire - simulations aéroélastiques réalisées à l’École de l'Air et de l'Espace ; conception, fabrication et essais expérimentaux menés par notre partenaire
+    en: 'Mitigation of flutter-induced vibrations using a nonlinear flap: aeroelastic simulations performed at the French Air and Space Force Academy; design, manufacturing and experimental tests carried out by our partner'
+  note:
+    fr: Postdoctorat Kailash Dhital, en collaboration avec l'ISAE-SUPAERO
+    en: Postdoc of Kailash Dhital, in collaboration with ISAE-SUPAERO
+- date:
+    fr: Janvier 2025
+    en: January 2025
+  images:
+  - /images/essaiCoflap.png
+  text:
+    fr: Réalisation d'essais de flottement d'une structure très flexible dans la soufflerie de l'École de l'Air et de l'Espace - mesure de la cinématique par caméras
+    en: Flutter tests on a very flexible structure in the wind tunnel of the French Air and Space Force Academy, with camera-based kinematic measurements
+  note:
+    fr: Thèse Florian Maetz, en collaboration avec l'ISAE-SUPMECA
+    en: PhD thesis of Florian Maetz, in collaboration with ISAE-SUPMECA
+- date:
+    fr: Septembre 2024
+    en: September 2024
+  images:
+  - /images/P1150959.JPG
+  - /images/P1150963.JPG
+  text:
+    fr: Caractérisation des vibrations aux interfaces de structures embarquées. Réalisation du montage expérimental et conduite des essais en vol sur le motoplaneur Busard, sur la base aérienne 701 de Salon-de-Provence
+    en: Characterisation of vibrations at the interfaces of on-board structures. Design of the experimental set-up and flight tests on the Busard motor glider at Air Base 701, Salon-de-Provence
+  note:
+    fr: Stage Adrien Benoit, en collaboration avec le CEA et l'ONERA
+    en: Internship of Adrien Benoit, in collaboration with CEA and ONERA
+- date:
+    fr: Juillet 2024
+    en: July 2024
+  images:
+  - /images/photo_jury_soutenance.jpg
+  text:
+    fr: Soutenance de mon HDR à l'École de l'Air et de l'Espace. Merci à tous les membres du jury !
+    en: Defence of my HDR (habilitation) at the French Air and Space Force Academy. Many thanks to all the members of the jury!
+- date:
+    fr: Avril 2024
+    en: April 2024
+  images:
+  - /images/WFEMNL.png
+  - /images/WFEMNL2.png
+  text:
+    fr: Extension de la WFEM pour prise en compte de non-linéarités localisées dans des structures périodiques
+    en: Extension of the WFEM to account for localised nonlinearities in periodic structures
+  doi:
+  - https://doi.org/10.1016/j.compstruc.2025.107778
+- date:
+    fr: Novembre 2023
+    en: November 2023
+  images:
+  - /images/halionfid.jpg
+  - /images/halionfid2.jpg
+  text:
+    fr: Présentation du projet HALION, sur le contrôle du flottement par absorbeur passif non-linéaire, au Forum Innovation Defense organisé par le Ministère des Armées.
+    en: Presentation of the HALION project, on flutter control with a passive nonlinear absorber, at the Defence Innovation Forum organised by the French Ministry of the Armed Forces.
+- date:
+    fr: Juin 2023
+    en: June 2023
+  images:
+  - /images/sansNES.gif
+  - /images/avecNES.gif
+  text:
+    fr: Ajout d'un absorbeur non-linéaire (type NES) pour contrôler les cycles limites post-flottement d'une aile flexible
+    en: Adding a nonlinear absorber (NES type) to control post-flutter limit cycles of a flexible wing
+- date:
+    fr: Octobre 2022
+    en: October 2022
+  images:
+  - /images/halion.png
+  text:
+    fr: Développement d'un simulateur de la dynamique post-flottement d'une aile très flexible
+    en: Development of a simulator for the post-flutter dynamics of a very flexible wing
+  note:
+    fr: Postdoctorat Roberto Alcorta, en collaboration avec l'ISAE-SUPAERO
+    en: Postdoc of Roberto Alcorta, in collaboration with ISAE-SUPAERO
+- date:
+    fr: Novembre 2021
+    en: November 2021
+  images:
+  - /images/resoInter2.png
+  - /images/resoInter.png
+  text:
+    fr: Étude et exploitation des résonances internes au sein de structures cycliques à pales élancées pour le contrôle des vibrations
+    en: Study and use of internal resonances in cyclic structures with slender blades for vibration control
+  doi:
+  - https://doi.org/10.1016/j.ijnonlinmec.2022.103941
+  - https://doi.org/10.1016/j.ymssp.2022.109232
+  note:
+    fr: Thèses Nicolas Di Palma et Samuel Quaegebeur, financées par Safran
+    en: PhD theses of Nicolas Di Palma and Samuel Quaegebeur, funded by Safran
+- date:
+    fr: Mai 2019
+    en: May 2019
+  images:
+  - /images/birotor.png
+  text:
+    fr: Prise en compte des effets non-linéaires sur un modèle bi-rotor couplé par un roulement
+    en: Nonlinear effects in a dual-rotor model coupled by a bearing
+  note:
+    fr: Thèse Cécile Dumartineix, financée par Safran
+    en: PhD thesis of Cécile Dumartineix, funded by Safran
+- date:
+    fr: Novembre 2018
+    en: November 2018
+  images:
+  - /images/CNCMS.png
+  text:
+    fr: Réduction de modèles par sous-structuration utilisant des modes complexes non linéaires et une réduction des interfaces, appliquée aux structures cycliques désaccordées
+    en: Model reduction by substructuring using complex nonlinear modes and interface reduction, applied to mistuned cyclic structures
+  doi:
+  - https://doi.org/10.1016/j.compstruc.2018.05.005

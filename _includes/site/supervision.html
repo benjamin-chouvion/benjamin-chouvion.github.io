@@ -1,0 +1,23 @@
+{% assign lang = page.lang | default: "fr" %}
+{% for status in site.data.supervision.sections %}
+<h2>{{ status.title[lang] }}</h2>
+{% for group in status.groups %}
+<h3>{{ group.title[lang] }}</h3>
+<div class="grid">
+{% for p in group.people %}
+<article class="card person">
+  <img src="{{ p.photo | relative_url }}" alt="" loading="lazy">
+  <div>
+    <p class="name"><strong>{{ p.name }}</strong> ({{ p.period[lang] }}){% if p.flag %} <em>{{ p.flag[lang] }}</em>{% endif %}</p>
+    {% for line in p.details[lang] %}<p>{{ line }}</p>{% endfor %}
+  </div>
+</article>
+{% endfor %}
+</div>
+{% endfor %}
+{% endfor %}
+<h3>{{ site.data.supervision.interns_title[lang] }}</h3>
+<ul class="interns">
+{% for i in site.data.supervision.interns %}<li><strong>{{ i.name }}</strong> ({{ i.year }}) : {{ i.topic[lang] }}</li>
+{% endfor %}
+</ul>

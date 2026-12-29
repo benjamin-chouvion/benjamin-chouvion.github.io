@@ -1,0 +1,282 @@
+sections:
+- title:
+    fr: En cours
+    en: Current
+  groups:
+  - title:
+      fr: Post-doctorants
+      en: Postdoctoral researchers
+    people:
+    - name: Hailu Gebremedhen
+      photo: /images/people/hailu.png
+      period:
+        fr: 18 mois, 2026-2028
+        en: 18 months, 2026-2028
+      details:
+        fr:
+        - Développement d’un outil de simulation du vol d’un kite pour la traction des navires
+        - Financement BPI, projet KIWIN
+        en:
+        - Development of a flight simulation tool for a ship-towing kite
+        - 'Funding: BPI, KIWIN project'
+    - name: Alexandre Schiavini
+      photo: /images/people/alexandre.png
+      period:
+        fr: 18 mois, 2026-2028
+        en: 18 months, 2026-2028
+      details:
+        fr:
+        - Modélisation avancée pour le contrôle vibratoire de structures spatiales
+        - Financement AID, projet CRESAT
+        en:
+        - Advanced modelling for vibration control of space structures
+        - 'Funding: AID, CRESAT project'
+    - name: Marguerite de La Bigne
+      photo: /images/people/marguerite.png
+      period:
+        fr: 24 mois, 2025-2027
+        en: 24 months, 2025-2027
+      details:
+        fr:
+        - Développement d’outils de dimensionnement pour le comportement non-linéaire d’un kite de traction
+        - Financement BPI, projet KIWIN
+        en:
+        - Development of sizing tools for the nonlinear behaviour of a traction kite
+        - 'Funding: BPI, KIWIN project'
+  - title:
+      fr: Doctorants
+      en: PhD students
+    people:
+    - name: Félix Lavanchy
+      photo: /images/people/felix.png
+      period:
+        fr: 2025-2028
+        en: 2025-2028
+      details:
+        fr:
+        - 'Dynamique d’une aile volante ultra-flexible : réduction de modèle et couplages aéroélastiques'
+        - Financement 50% région HdF / 50% AID
+        - 'Co-encadrants : Olivier Thomas et Charlélie Bertrand (ENSAM)'
+        en:
+        - 'Dynamics of an ultra-flexible flying wing: model reduction and aeroelastic couplings'
+        - 'Funding: 50% Hauts-de-France region / 50% AID'
+        - 'Co-supervisors: Olivier Thomas and Charlélie Bertrand (ENSAM)'
+    - name: Paul Pinel de Golleville
+      photo: /images/people/paul.png
+      period:
+        fr: 2025-2028
+        en: 2025-2028
+      details:
+        fr:
+        - Contribution à la modélisation des couplages aéroélastiques rotor structure en application à l’hélicoptère
+        - 'Financement : CIFRE AIRBUS'
+        - 'Co-encadrant : Olivier Montagnier (EAE)'
+        en:
+        - Modelling of aeroelastic rotor-structure couplings applied to helicopters
+        - 'Funding: CIFRE AIRBUS'
+        - 'Co-supervisor: Olivier Montagnier (EAE)'
+    - name: Florian Maetz
+      photo: /images/people/florian.png
+      period:
+        fr: 2023-2026
+        en: 2023-2026
+      details:
+        fr:
+        - Assimilation de mesures par caméras sur des modèles d’ailes en grands déplacements et grandes rotations
+        - 'Financement : 50% AID / 50% ISAE-SUPMECA'
+        - 'Co-encadrant : Annie Leroy (EAE), Franck Renaud (SUPMECA) et Jean-Luc Dion (SUPMECA)'
+        en:
+        - Assimilation of camera measurements into wing models undergoing large displacements and rotations
+        - 'Funding: 50% AID / 50% ISAE-SUPMECA'
+        - 'Co-supervisor: Annie Leroy (EAE), Franck Renaud (SUPMECA) and Jean-Luc Dion (SUPMECA)'
+- title:
+    fr: Terminés
+    en: Completed
+  groups:
+  - title:
+      fr: Post-doctorant
+      en: Postdoctoral researchers
+    people:
+    - name: Kailash Dhital
+      photo: /images/people/kailash.png
+      period:
+        fr: 27 mois, 2024-2026
+        en: 27 months, 2024-2026
+      details:
+        fr:
+        - Développement de modèles pour le contrôle passif de flottement d’ailes très flexibles par utilisation de volets non-linéaires
+        - Financement AID, projet COFLAP
+        en:
+        - Development of models for passive flutter control of very flexible wings using nonlinear flaps
+        - 'Funding: AID, COFLAP project'
+    - name: Roberto Alcorta
+      photo: /images/people/roberto.png
+      period:
+        fr: 18 mois, 2022-2023
+        en: 18 months, 2022-2023
+      details:
+        fr:
+        - Maîtrise du flottement d’ailes très flexibles de drones par ajout d’amortisseurs non-linéaires
+        - 'Financement : AID, projet HALION'
+        - 'Devenir : Maître de conférences, INSA de Lyon'
+        en:
+        - Flutter control of very flexible drone wings with nonlinear dampers
+        - 'Funding: AID, HALION project'
+        - 'Now: Associate Professor, INSA de Lyon'
+  - title:
+      fr: Doctorants
+      en: PhD students
+    people:
+    - name: Nicolas Duboël
+      photo: /images/people/nicolasd.png
+      period:
+        fr: 2023-2025
+        en: 2023-2025
+      details:
+        fr:
+        - Développement d’outils de dimensionnement pour le comportement non-linéaire d’un kite de traction
+        - 'Financement : BPI, projet KIWIN'
+        - 'Co-encadrant : Kostia Roncin (EAE), Loïc Darridon (Univ. Montpellier)'
+        - 'Devenir : Ingénieur calcul, Capgemini Engineering'
+        en:
+        - Development of sizing tools for the nonlinear behaviour of a traction kite
+        - 'Funding: BPI, KIWIN project'
+        - 'Co-supervisor: Kostia Roncin (EAE), Loïc Darridon (Univ. Montpellier)'
+        - 'Now: Simulation engineer, Capgemini Engineering'
+      flag:
+        fr: thèse arrêtée par le doctorant
+        en: thesis discontinued by the student
+    - name: Nicolas Di Palma
+      photo: /images/people/nicolasdp.png
+      period:
+        fr: 2018-2022
+        en: 2018-2022
+      details:
+        fr:
+        - 'Dynamique non linéaire des aubages : comportement multi-harmonique avec couplage torsion-flexion'
+        - 'Financement :  CIFRE SAFRAN AE'
+        - 'Co-encadrant : Fabrice Thouverez (ECL)'
+        - 'Devenir : Ingénieur de recherche, Framatome'
+        en:
+        - 'Nonlinear dynamics of blades: multi-harmonic behaviour with torsion-bending coupling'
+        - 'Funding: CIFRE SAFRAN AE'
+        - 'Co-supervisor: Fabrice Thouverez (ECL)'
+        - 'Now: Research engineer, Framatome'
+    - name: Samuel Quaegebeur
+      photo: /images/people/samuel.png
+      period:
+        fr: 2018-2021
+        en: 2018-2021
+      details:
+        fr:
+        - Prévision de la réponse forcée de roues aubagées désaccordées en présence de non-linéarités de frottement
+        - 'Financement : CIFRE SAFRAN HE'
+        - 'Co-encadrant : Fabrice Thouverez (ECL)'
+        - 'Devenir : Chaire de Professeur Junior, ECL'
+        en:
+        - Forced response prediction of mistuned bladed disks with friction nonlinearities
+        - 'Funding: CIFRE SAFRAN HE'
+        - 'Co-supervisor: Fabrice Thouverez (ECL)'
+        - 'Now: Junior Professor Chair, ECL'
+    - name: Zihan Shen
+      photo: /images/people/zihan.png
+      period:
+        fr: 2016-2020
+        en: 2016-2020
+      details:
+        fr:
+        - Simulation et analyse de la dynamique non-linéaire des rotors à grande vitesse de rotation
+        - 'Financement : CIFRE ANSYS'
+        - 'Co-encadrant : Fabrice Thouverez (ECL)'
+        - 'Devenir : Ingénieur de recherche, ESI France'
+        en:
+        - Simulation and analysis of the nonlinear dynamics of high-speed rotors
+        - 'Funding: CIFRE ANSYS'
+        - 'Co-supervisor: Fabrice Thouverez (ECL)'
+        - 'Now: Research engineer, ESI France'
+    - name: Cécile Dumartineix
+      photo: /images/people/cecile.png
+      period:
+        fr: 2016-2019
+        en: 2016-2019
+      details:
+        fr:
+        - Modélisation et étude de la dynamique complexe d’un système bi-rotor aubagé couplé
+        - 'Financement : CIFRE SAFRAN AE'
+        - 'Co-encadrant : Fabrice Thouverez (ECL)'
+        - 'Devenir : Ingénieur méthodes, SAFRAN AE'
+        en:
+        - Modelling and study of the complex dynamics of a coupled bladed dual-rotor system
+        - 'Funding: CIFRE SAFRAN AE'
+        - 'Co-supervisor: Fabrice Thouverez (ECL)'
+        - 'Now: Methods engineer, SAFRAN AE'
+    - name: Colas Joannin
+      photo: /images/people/colas.png
+      period:
+        fr: 2014-2017
+        en: 2014-2017
+      details:
+        fr:
+        - 'Réduction de modèle par sous-structuration et modes non-linéaires : Application à la dynamique des roues aubagées'
+        - 'Financement : CIFRE SAFRAN HE'
+        - 'Co-encadrant : Fabrice Thouverez (ECL)'
+        - 'Devenir : Responsable groupe Applications, COMSOL France'
+        en:
+        - 'Model reduction by substructuring and nonlinear modes: application to bladed disk dynamics'
+        - 'Funding: CIFRE SAFRAN HE'
+        - 'Co-supervisor: Fabrice Thouverez (ECL)'
+        - 'Now: Applications group manager, COMSOL France'
+interns_title:
+  fr: Stagiaires Master
+  en: Master's interns
+interns:
+- name: Alexandre Barreca
+  year: 2026
+  topic:
+    fr: Etude expérimentale du comportement de câbles d'attache en UHMPE
+    en: Experimental study of the behaviour of UHMWPE tether cables
+- name: Armelle Treguer
+  year: 2025
+  topic:
+    fr: Modélisation des lignes de traction d’un cerf-volant
+    en: Modelling of kite traction lines
+- name: Ariane Bosq
+  year: 2025
+  topic:
+    fr: Simulation éléments-finis d’un cerf-volant
+    en: Finite element simulation of a kite
+- name: Cécile Lorrillard
+  year: 2025
+  topic:
+    fr: Contrôle passif de flottement d’ailes très flexibles de drone solaire
+    en: Passive flutter control of very flexible solar drone wings
+- name: Pasiphaé Kerlau
+  year: 2025
+  topic:
+    fr: Exploitation de mesures vibratoires en vol d’un système embarqué
+    en: Processing of in-flight vibration measurements of an on-board system
+- name: Adrien Benoit
+  year: 2024
+  topic:
+    fr: Conception d’un système embarqué sur avion pour mesures vibratoires en vol
+    en: Design of an on-board system for in-flight vibration measurements
+- name: Haitam Katif
+  year: 2024
+  topic:
+    fr: Analyse de la bifurcation responsable du flottement de corps rigide
+    en: Analysis of the bifurcation responsible for rigid-body flutter
+- name: Tom Benion
+  year: 2023
+  topic:
+    fr: Modélisation d’une voile de kite
+    en: Modelling of a kite sail
+- name: Fabien Ferreira
+  year: 2023
+  topic:
+    fr: Simulation d’un avion flexible - couplage entre dynamique de vol et aéroélasticité
+    en: 'Simulation of a flexible aircraft: coupling between flight dynamics and aeroelasticity'
+- name: Adrien Martin
+  year: 2015
+  topic:
+    fr: 'Simulation en dynamique non-linéaire : application au cas des roues aubagées'
+    en: Nonlinear dynamic simulation applied to bladed disks
