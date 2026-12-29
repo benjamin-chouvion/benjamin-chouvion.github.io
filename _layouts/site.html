@@ -41,7 +41,7 @@
   </div>
   <main id="contenu" class="home">
     <aside><img class="portrait" src="{{ '/images/people/profile.png' | relative_url }}" alt="{{ ui.portrait }}"></aside>
-    <div class="prose"><div class="heading"><h1>{{ ui.role }}</h1>{% include site/anim.html %}</div>{{ content }}</div>
+    <div class="prose"><h1>{{ ui.role }}</h1>{% include site/anim.html %}{{ content }}</div>
   </main>
   {% else %}
   <div class="title"><div class="wrap heading"><h1>{{ page.heading | default: page.title }}</h1>{% include site/anim.html %}</div></div>
