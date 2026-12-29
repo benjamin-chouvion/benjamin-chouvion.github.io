@@ -24,7 +24,7 @@
 <body>
   <a class="skip" href="#contenu">{{ ui.skip }}</a>
   <header class="bar">
-    <a class="brand" href="{% if lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{{ site.title }}</a>
+    <a class="brand" href="{{ ui.nav[0].url | relative_url }}">{{ site.title }}</a>
     <nav aria-label="{{ ui.menu }}">
       {% for item in ui.nav %}<a href="{{ item.url | relative_url }}"{% if item.ref == page.ref %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
     </nav>
@@ -41,10 +41,10 @@
   </div>
   <main id="contenu" class="home">
     <aside><img class="portrait" src="{{ '/images/people/profile.png' | relative_url }}" alt="{{ ui.portrait }}"></aside>
-    <div class="prose"><h1>{{ ui.role }}</h1>{{ content }}</div>
+    <div class="prose"><h1>{{ ui.role }}</h1>{% include site/anim.html %}{{ content }}</div>
   </main>
   {% else %}
-  <div class="title"><div class="wrap"><h1>{{ page.heading | default: page.title }}</h1></div></div>
+  <div class="title"><div class="wrap heading"><h1>{{ page.heading | default: page.title }}</h1>{% include site/anim.html %}</div></div>
   <main id="contenu" class="wrap prose">{{ content }}</main>
   {% endif %}
 
@@ -57,5 +57,6 @@
     <span>{{ ui.school }} · Salon-de-Provence</span>
   </footer>
   <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/anim.js' | relative_url }}"></script>
 </body>
 </html>

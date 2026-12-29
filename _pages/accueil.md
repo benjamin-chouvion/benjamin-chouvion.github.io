@@ -1,12 +1,11 @@
 ---
 layout: site
 title: "Accueil"
-permalink: /
+permalink: /fr/
 ref: home
 lang: fr
 redirect_from:
   - /accueil/
-  - /about.html
 ---
 
 J’ai débuté mes fonctions d’enseignant-chercheur en tant que maître de conférences à l’École Centrale de Lyon ([ECL](https://www.ec-lyon.fr/)) en 2014 au Laboratoire de Tribologie et Dynamique des Systèmes ([LTDS](https://ltds.ec-lyon.fr/)), avant de rejoindre en détachement l’École de l’Air et de l’Espace ([EAE](https://www.ecole-air-espace.fr/)) en 2020. J’exerce actuellement mes activités de recherche au sein du Centre de recherche de l’École de l’Air et de l’Espace ([CREA](https://crea.ecole-air-espace.fr/)).

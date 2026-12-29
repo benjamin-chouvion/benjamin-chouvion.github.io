@@ -1,9 +1,12 @@
 ---
 layout: site
 title: "Home"
-permalink: /en/
+permalink: /
 ref: home
 lang: en
+redirect_from:
+  - /en/
+  - /about.html
 ---
 
 I started as an associate professor at École Centrale de Lyon ([ECL](https://www.ec-lyon.fr/)) in 2014, in the Laboratory of Tribology and System Dynamics ([LTDS](https://ltds.ec-lyon.fr/)), before joining the French Air and Space Force Academy ([EAE](https://www.ecole-air-espace.fr/)) on secondment in 2020. I currently carry out my research at the Academy's Research Center ([CREA](https://crea.ecole-air-espace.fr/)).
