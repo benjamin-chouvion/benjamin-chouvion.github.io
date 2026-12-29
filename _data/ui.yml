@@ -2,7 +2,7 @@ fr:
   role: Maître de conférences (HDR) en dynamique des structures
   nav:
   - ref: home
-    url: /
+    url: /fr/
     title: Accueil
   - ref: bio
     url: /mini-bio/
@@ -32,7 +32,7 @@ en:
   role: Associate Professor (HDR) in structural dynamics
   nav:
   - ref: home
-    url: /en/
+    url: /
     title: Home
   - ref: bio
     url: /en/short-bio/
