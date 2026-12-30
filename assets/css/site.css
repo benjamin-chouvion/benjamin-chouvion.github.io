@@ -40,7 +40,9 @@ main.wrap { padding-top:28px; padding-bottom:56px; }
 .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr)); gap:20px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
 .person { display:flex; gap:16px; padding:18px; }
-.person img { width:76px; height:76px; border-radius:50%; object-fit:cover; flex:none; }
+.photo { position:relative; flex:none; align-self:flex-start; width:100px; line-height:0; }
+.photo img { width:100%; height:auto; }
+.photo::after { content:""; position:absolute; inset:0; border:3px solid var(--head); border-radius:14.7% / 11.8%; }
 .person p { margin:4px 0 0; font-size:14px; } .person .name { font-size:17px; margin:0 0 6px; }
 .media { display:flex; gap:8px; padding:12px; background:#fff; height:254px; }
 .media a { flex:1 1 0; min-width:0; } .media img { width:100%; height:100%; object-fit:contain; }

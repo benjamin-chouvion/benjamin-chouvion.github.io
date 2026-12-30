@@ -92,6 +92,19 @@
     fr: Ajout d'un absorbeur non-linéaire (type NES) pour contrôler les cycles limites post-flottement d'une aile flexible
     en: Adding a nonlinear absorber (NES type) to control post-flutter limit cycles of a flexible wing
 - date:
+    fr: Janvier 2023
+    en: January 2023
+  images:
+  - /images/pf_rotor_jeffcott.png
+  text:
+    fr: 'Rotor de Jeffcott non linéaire en régime supercritique : cycles limites, régimes quasi-périodiques et frottement contre le stator'
+    en: 'Nonlinear Jeffcott rotor in the supercritical regime: limit cycles, quasi-periodic motions and rubbing against the stator'
+  note:
+    fr: 'Postdoctorat Roberto Alcorta, avec O. Montagnier'
+    en: 'Postdoc of Roberto Alcorta, with O. Montagnier'
+  doi:
+  - https://doi.org/10.1016/j.ijnonlinmec.2022.104272
+- date:
     fr: Octobre 2022
     en: October 2022
   images:
@@ -138,3 +151,43 @@
     en: Model reduction by substructuring using complex nonlinear modes and interface reduction, applied to mistuned cyclic structures
   doi:
   - https://doi.org/10.1016/j.compstruc.2018.05.005
+- date:
+    fr: Février 2015
+    en: February 2015
+  images:
+  - /images/pf_roue_desaccordee.png
+  text:
+    fr: 'Roues aubagées désaccordées avec frottement : synthèse modale fondée sur les modes complexes non linéaires, jusqu’à un modèle éléments finis industriel'
+    en: 'Mistuned bladed disks with friction: component mode synthesis based on nonlinear complex modes, up to an industrial finite element model'
+  note:
+    fr: 'Thèse Colas Joannin (École Centrale de Lyon), avec Safran'
+    en: 'PhD thesis of Colas Joannin (École Centrale de Lyon), with Safran'
+  doi:
+  - https://doi.org/10.1016/j.ymssp.2016.05.044
+- date:
+    fr: Juin 2014
+    en: June 2014
+  images:
+  - /images/pf_chaos_polynomial.gif
+  text:
+    fr: 'Incertitudes : deux nouveaux critères d’erreur pour raffiner automatiquement un chaos polynomial multi-éléments'
+    en: 'Uncertainty quantification: two new error criteria for the adaptive refinement of multi-element polynomial chaos'
+  note:
+    fr: 'Travaux au LMA, avec E. Sarrouy'
+    en: 'Work carried out at LMA with E. Sarrouy'
+  doi:
+  - https://doi.org/10.1016/j.ymssp.2015.05.007
+- date:
+    fr: Avril 2010
+    en: April 2010
+  images:
+  - /images/pf_anneau_mems.gif
+  text:
+    fr: 'Vibrations de résonateurs MEMS en anneau : une méthode ondulatoire exacte (tracé de rayons) pour les réseaux de poutres droites et courbes, dans le plan et hors plan'
+    en: 'Vibrations of MEMS ring resonators: an exact wave-based method (ray tracing) for networks of straight and curved beams, in plane and out of plane'
+  note:
+    fr: 'Thèse de doctorat, University of Nottingham, avec le soutien d’Atlantic Inertial Systems'
+    en: 'PhD thesis, University of Nottingham, supported by Atlantic Inertial Systems'
+  doi:
+  - https://doi.org/10.1016/j.jsv.2010.05.023
+  - https://doi.org/10.1016/j.compstruc.2010.08.010
