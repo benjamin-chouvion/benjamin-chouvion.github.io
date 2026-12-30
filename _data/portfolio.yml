@@ -1,4 +1,17 @@
 - date:
+    fr: Septembre 2026
+    en: September 2026
+  images:
+  - /images/pf_nltva_robuste.png
+  text:
+    fr: 'Optimisation robuste d’un absorbeur non linéaire contre le flottement : contrairement à l’optimum déterministe, la conception retenue reste supercritique malgré la dispersion de fabrication'
+    en: 'Robust optimisation of a nonlinear absorber against flutter: unlike the deterministic optimum, the selected design remains supercritical despite manufacturing scatter'
+  note:
+    fr: 'Collaboration avec N. Razaaly'
+    en: 'Collaboration with N. Razaaly'
+  doi:
+  - https://doi.org/10.1007/s00158-026-04420-9
+- date:
     fr: Mars 2026
     en: March 2026
   images:
