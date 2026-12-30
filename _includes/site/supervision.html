@@ -6,7 +6,7 @@
 <div class="grid">
 {% for p in group.people %}
 <article class="card person">
-  <img src="{{ p.photo | relative_url }}" alt="" loading="lazy">
+  <span class="photo"><img src="{{ p.photo | relative_url }}" alt="" loading="lazy"></span>
   <div>
     <p class="name"><strong>{{ p.name }}</strong> ({{ p.period[lang] }}){% if p.flag %} <em>{{ p.flag[lang] }}</em>{% endif %}</p>
     {% for line in p.details[lang] %}<p>{{ line }}</p>{% endfor %}
