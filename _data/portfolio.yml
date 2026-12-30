@@ -100,8 +100,8 @@
     fr: 'Rotor de Jeffcott non linéaire en régime supercritique : cycles limites, régimes quasi-périodiques et frottement contre le stator'
     en: 'Nonlinear Jeffcott rotor in the supercritical regime: limit cycles, quasi-periodic motions and rubbing against the stator'
   note:
-    fr: 'Postdoctorat Roberto Alcorta, avec O. Montagnier'
-    en: 'Postdoc of Roberto Alcorta, with O. Montagnier'
+    fr: 'Postdoctorat Roberto Alcorta'
+    en: 'Postdoc of Roberto Alcorta'
   doi:
   - https://doi.org/10.1016/j.ijnonlinmec.2022.104272
 - date:
@@ -152,16 +152,16 @@
   doi:
   - https://doi.org/10.1016/j.compstruc.2018.05.005
 - date:
-    fr: Février 2015
-    en: February 2015
+    fr: Septembre 2015
+    en: September 2015
   images:
   - /images/pf_roue_desaccordee.png
   text:
     fr: 'Roues aubagées désaccordées avec frottement : synthèse modale fondée sur les modes complexes non linéaires, jusqu’à un modèle éléments finis industriel'
     en: 'Mistuned bladed disks with friction: component mode synthesis based on nonlinear complex modes, up to an industrial finite element model'
   note:
-    fr: 'Thèse Colas Joannin (École Centrale de Lyon), avec Safran'
-    en: 'PhD thesis of Colas Joannin (École Centrale de Lyon), with Safran'
+    fr: 'Thèse Colas Joannin, avec Safran'
+    en: 'PhD thesis of Colas Joannin, with Safran'
   doi:
   - https://doi.org/10.1016/j.ymssp.2016.05.044
 - date:

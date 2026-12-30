@@ -48,10 +48,14 @@ A: { T: 4, still: 0.3, make: function (svg) {
     ball.setAttribute("cy", Y + G * defl(x0, c) - R - 2 - 78 * 4 * u * (1 - u));
   };
 } },
-/* B : pendule frappant une chaîne périodique ; l'onde se réfléchit sur le mur et relance le pendule (d'Alembert) */
-B: { T: 4, still: 2.9, make: function (svg) {
-  var t_ = tools(svg), Tsw = 2, Tp = 2, T = Tsw + Tp, N = 15, x1 = 112, dx = 30, Y = 112, wall = x1 + N * dx - 6;
-  var Lw = wall - x1, wd = 30, A = 15;
+/* B : pendule frappant une chaîne périodique ; l'onde se réfléchit sur le mur et relance le pendule (d'Alembert).
+   Le choc lance l'onde sans délai ; à son retour, la première masse emporte la boule jusqu'à sa vitesse maximale. */
+B: { T: 4.027, still: 2.9, make: function (svg) {
+  var t_ = tools(svg), Tsw = 2, Tp = 2, N = 15, x1 = 112, dx = 30, Y = 112, wall = x1 + N * dx - 6;
+  var Lw = wall - x1, A = 11, D = 0.3, c = 2 * Lw / Tp;
+  var px = 94, py = 10, len = Y - py;
+  var t0 = D / 4 - Math.asin(A / 2 / (len * 0.72)) * Tsw / Math.PI;
+  var ti = t0 + Tsw, T = ti + Tp;   /* instant du choc ; période */
   t_.set(t_.add(), [[wall, Y - 24], [wall, Y + 24]]);
   var hatch = ""; for (var y = Y - 18; y <= Y + 24; y += 8) hatch += "M" + wall + " " + y + "l8 -8";
   t_.add("ghost", "path", { d: hatch });
@@ -59,25 +63,24 @@ B: { T: 4, still: 2.9, make: function (svg) {
   var springs = [], masses = [];
   for (var i = 0; i < N; i++) springs.push(t_.add());
   for (var j = 0; j < N; j++) masses.push(t_.add("body-fill", "rect", { width: 11, height: 20, y: Y - 10, rx: 2 }));
-  var px = 94, py = 10, len = Y - py;
   t_.set(t_.add(), [[px - 14, py], [px + 14, py]]);
   var rod = t_.add(), bob = t_.add("fill", "circle", { r: 11 });
-  function g(s) { return Math.exp(-s * s / (wd * wd)); }
+  function h(s) { return s > 0 && s < D ? Math.pow(Math.sin(Math.PI * s / D), 2) : 0; }
+  /* onde incidente et onde réfléchie (encastrement), y compris la fin du cycle précédent */
+  function u(x, tau) {
+    return [tau, tau + T].reduce(function (v, tt) { return v + A * (h(tt - ti - x / c) - h(tt - ti - (2 * Lw - x) / c)); }, 0);
+  }
   return function (t) {
-    var tau = mod(t, T), th = 0, u = function () { return 0; };
-    if (tau < Tsw) th = 0.72 * Math.sin(Math.PI * tau / Tsw);
-    else {
-      var s = -3 * wd + (2 * Lw + 6 * wd) * (tau - Tsw) / Tp;
-      u = function (x) { return A * (g(x - s) - g(2 * Lw - x - s)); };
-    }
-    var X = masses.map(function (m, i) { var v = x1 + i * dx + u(i * dx); m.setAttribute("x", v - 5.5); return v; });
+    var tau = mod(t, T), u0 = u(0, tau);
+    var X = masses.map(function (m, i) { var v = x1 + i * dx + u(i * dx, tau); m.setAttribute("x", v - 5.5); return v; });
     springs.forEach(function (sp, i) {
       var a = X[i] + 5.5, b = i < N - 1 ? X[i + 1] - 5.5 : wall, pts = [[a, Y]];
       for (var k = 1; k < 6; k++) pts.push([a + (b - a) * k / 6, Y + (k % 2 ? -5 : 5)]);
       pts.push([b, Y]); t_.set(sp, pts);
     });
+    /* contact avec la première masse au départ, puis vol libre jusqu'au choc, puis repos */
+    var th = tau < D / 4 ? Math.asin(-Math.min(0, u0) / len) : tau < ti ? 0.72 * Math.sin(Math.PI * (tau - t0) / Tsw) : Math.asin(-Math.min(0, u0) / len);
     var bx = px - len * Math.sin(th), by = py + len * Math.cos(th);
-    if (tau >= Tsw) bx += Math.min(0, u(0));
     t_.set(rod, [[px, py], [bx, by]]); bob.setAttribute("cx", bx); bob.setAttribute("cy", by);
   };
 } },
