@@ -6,7 +6,11 @@ ref: opp
 lang: en
 ---
 
-Internship, PhD and postdoctoral positions are often open in my team at the French Air and Space Force Academy. Feel free to contact me if you are interested in my research topics and their applications in aeronautics and space.
+There are no open positions at the moment. Feel free to contact me if you are interested in my research topics and their applications in aeronautics and space.
+
+{% comment %}
+Template of past offers: to publish one again, copy it below this comment block.
+The PDFs have been deleted: add the new one to files/ and replace NOM.pdf.
 
 ## PhD
 
@@ -14,7 +18,7 @@ Internship, PhD and postdoctoral positions are often open in my team at the Fren
 
   > → Development of a nonlinear vibration isolation device for payloads on board aerospace platforms
 
-More details on the offer [here](/files/theseEAELMA.pdf).
+More details on the offer [here](/files/NOM.pdf).
 
 ## Postdoctoral position
 
@@ -22,7 +26,7 @@ More details on the offer [here](/files/theseEAELMA.pdf).
 
   > → Sensitivity analysis and robust parametric optimisation of highly flexible wings with complex nonlinear behaviour
 
-More details [here](/files/Postdoc-Robust_Optim_Bif.pdf).
+More details [here](/files/NOM.pdf).
 
 ## Master's internships
 
@@ -36,4 +40,5 @@ More information on the [French civil service website](https://www.pass.fonction
 
   > → Sizing of a quasi-zero-stiffness vibration isolation system
 
-More information on the [French civil service website](https://www.pass.fonction-publique.gouv.fr/offre/aae-dimensionnement-dun-systeme-disolation-vibratoire-raideur-quasi-nulle); see also the [related PhD topic](/files/theseEAELMA.pdf).
+More information on the [French civil service website](https://www.pass.fonction-publique.gouv.fr/offre/aae-dimensionnement-dun-systeme-disolation-vibratoire-raideur-quasi-nulle); see also the [related PhD topic](/files/NOM.pdf).
+{% endcomment %}

@@ -20,14 +20,14 @@ function range(n) { var a = []; for (var i = 0; i <= n; i++) a.push(i / n); retu
 function mod(t, T) { return ((t % T) + T) % T; }
 
 var scenes = {
-/* A : balle rebondissant sur une corde tendue fixée aux deux bouts (omega_n = n omega_1), réponse établie périodique.
-   Effort de contact en demi-sinus de durée tc. La balle suit la corde pendant le contact, puis suit une parabole : apogée constant. */
+/* A : balle rebondissant sur une poutre d'Euler-Bernoulli bi-appuyée (omega_n = n^2 omega_1), réponse établie périodique.
+   Effort de contact en demi-sinus de durée tc. La balle suit la poutre pendant le contact, puis suit une parabole : apogée constant. */
 A: { T: 4, still: 0.3, make: function (svg) {
-  var t_ = tools(svg), T = 4, x0 = 0.28, N = 30, L = 40, W = 520, Y = 108, R = 9, H = 78, tc = 0.2, K = 16, modes = [], force = [], sum = 0, k;
+  var t_ = tools(svg), T = 4, x0 = 0.28, N = 14, L = 40, W = 520, Y = 108, R = 9, H = 78, tc = 0.14, K = 16, modes = [], force = [], sum = 0, k;
   for (var n = 1; n <= N; n++) {
-    var w = TAU * 0.45 * n, sg = 0.8 + 0.02 * n;
+    var w = TAU * 0.4 * n * n, sg = 0.7 + 0.012 * n * n;
     var er = Math.exp(-sg * T), dr = 1 - er * Math.cos(w * T), di = -er * Math.sin(w * T);
-    modes.push({ w: w, sg: sg, dr: dr, di: di, a: Math.sin(n * Math.PI * x0) / n });
+    modes.push({ w: w, sg: sg, dr: dr, di: di, a: Math.sin(n * Math.PI * x0) / (n * n) });
   }
   for (k = 0; k < K; k++) { var f = Math.sin(Math.PI * (k + 0.5) / K); force.push({ t: (k + 0.5) * tc / K, f: f }); sum += f; }
   /* réponse à des impulsions répétées tous les T : Im[ exp(s tau) / (1 - exp(s T)) ] */
@@ -44,11 +44,11 @@ A: { T: 4, still: 0.3, make: function (svg) {
   var G = 22 / peak, y0 = G * defl(x0, coefs(0)), yc = G * defl(x0, coefs(tc));
   t_.set(t_.add("ghost"), [[L, Y], [L + W, Y]]);
   [L, L + W].forEach(function (x) { t_.set(t_.add(), [[x, Y], [x - 9, Y + 15], [x + 9, Y + 15]], true); });
-  var str = t_.add("thick"), ball = t_.add("fill", "circle", { r: R });
+  var beam = t_.add("thick"), ball = t_.add("fill", "circle", { r: R });
   return function (t) {
     var tau = mod(t, T), c = coefs(tau), u = (tau - tc) / (T - tc);
     var low = tau < tc ? G * defl(x0, c) : yc + (y0 - yc) * u - H * 4 * u * (1 - u);   /* point bas de la balle */
-    t_.set(str, range(160).map(function (x) { return [L + W * x, Y + G * defl(x, c)]; }));
+    t_.set(beam, range(160).map(function (x) { return [L + W * x, Y + G * defl(x, c)]; }));
     ball.setAttribute("cx", L + W * x0);
     ball.setAttribute("cy", Y + low - R - 2);
   };
