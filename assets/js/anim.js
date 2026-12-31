@@ -20,32 +20,37 @@ function range(n) { var a = []; for (var i = 0; i <= n; i++) a.push(i / n); retu
 function mod(t, T) { return ((t % T) + T) % T; }
 
 var scenes = {
-/* A : balle rebondissant sur une poutre bi-appuyée. Somme modale, omega_n = n^2 omega_1, réponse établie périodique */
+/* A : balle rebondissant sur une corde tendue fixée aux deux bouts (omega_n = n omega_1), réponse établie périodique.
+   Effort de contact en demi-sinus de durée tc. La balle suit la corde pendant le contact, puis suit une parabole : apogée constant. */
 A: { T: 4, still: 0.3, make: function (svg) {
-  var t_ = tools(svg), T = 4, x0 = 0.28, N = 14, L = 40, W = 520, Y = 108, R = 9, modes = [];
+  var t_ = tools(svg), T = 4, x0 = 0.28, N = 30, L = 40, W = 520, Y = 108, R = 9, H = 78, tc = 0.2, K = 16, modes = [], force = [], sum = 0, k;
   for (var n = 1; n <= N; n++) {
-    var w = TAU * 0.14 * n * n, sg = 0.6 + 0.012 * n * n;
+    var w = TAU * 0.45 * n, sg = 0.8 + 0.02 * n;
     var er = Math.exp(-sg * T), dr = 1 - er * Math.cos(w * T), di = -er * Math.sin(w * T);
-    modes.push({ n: n, w: w, sg: sg, dr: dr, di: di, a: Math.sin(n * Math.PI * x0) * Math.exp(-n * n / 64) / n });
+    modes.push({ w: w, sg: sg, dr: dr, di: di, a: Math.sin(n * Math.PI * x0) / n });
   }
-  /* q(tau) = Im[ exp(s tau) / (1 - exp(s T)) ] : somme de tous les impacts passés */
+  for (k = 0; k < K; k++) { var f = Math.sin(Math.PI * (k + 0.5) / K); force.push({ t: (k + 0.5) * tc / K, f: f }); sum += f; }
+  /* réponse à des impulsions répétées tous les T : Im[ exp(s tau) / (1 - exp(s T)) ] */
   function q(m, tau) {
     var e = Math.exp(-m.sg * tau), c = Math.cos(m.w * tau), s = Math.sin(m.w * tau);
     return e * (s * m.dr - c * m.di) / (m.dr * m.dr + m.di * m.di);
   }
+  function coefs(tau) {
+    return modes.map(function (m) { return m.a * force.reduce(function (v, p) { return v + p.f / sum * q(m, mod(tau - p.t, T)); }, 0); });
+  }
   function defl(x, coef) { var v = 0; for (var i = 0; i < N; i++) v += coef[i] * Math.sin((i + 1) * Math.PI * x); return v; }
-  function coefs(tau) { return modes.map(function (m) { return m.a * q(m, tau); }); }
   var peak = 0;
-  for (var k = 0; k < 400; k++) { var c = coefs(T * k / 400); for (var j = 0; j <= 60; j++) peak = Math.max(peak, Math.abs(defl(j / 60, c))); }
-  var G = 26 / peak;
+  for (k = 0; k < 400; k++) { var c = coefs(T * k / 400); for (var j = 0; j <= 60; j++) peak = Math.max(peak, Math.abs(defl(j / 60, c))); }
+  var G = 22 / peak, y0 = G * defl(x0, coefs(0)), yc = G * defl(x0, coefs(tc));
   t_.set(t_.add("ghost"), [[L, Y], [L + W, Y]]);
   [L, L + W].forEach(function (x) { t_.set(t_.add(), [[x, Y], [x - 9, Y + 15], [x + 9, Y + 15]], true); });
-  var beam = t_.add("thick"), ball = t_.add("fill", "circle", { r: R });
+  var str = t_.add("thick"), ball = t_.add("fill", "circle", { r: R });
   return function (t) {
-    var tau = mod(t, T), c = coefs(tau), u = tau / T;
-    t_.set(beam, range(160).map(function (x) { return [L + W * x, Y + G * defl(x, c)]; }));
+    var tau = mod(t, T), c = coefs(tau), u = (tau - tc) / (T - tc);
+    var low = tau < tc ? G * defl(x0, c) : yc + (y0 - yc) * u - H * 4 * u * (1 - u);   /* point bas de la balle */
+    t_.set(str, range(160).map(function (x) { return [L + W * x, Y + G * defl(x, c)]; }));
     ball.setAttribute("cx", L + W * x0);
-    ball.setAttribute("cy", Y + G * defl(x0, c) - R - 2 - 78 * 4 * u * (1 - u));
+    ball.setAttribute("cy", Y + low - R - 2);
   };
 } },
 /* B : pendule frappant une chaîne périodique ; l'onde se réfléchit sur le mur et relance le pendule (d'Alembert).
