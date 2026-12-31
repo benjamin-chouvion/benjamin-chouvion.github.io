@@ -7,6 +7,7 @@ lang: en
 ---
 
 <ul class="timeline">
+  <li><strong>Since 2026</strong> <span>Head of the A3S team (Aerospace, Signals and Systems) at CREA</span></li>
   <li><strong>2024</strong> <span>Habilitation à diriger des recherches (HDR), Aix-Marseille University</span></li>
   <li><strong>Since 2020</strong> <span>Associate Professor on secondment at the French Air and Space Force Academy, Salon-de-Provence</span></li>
   <li><strong>2014 - 2020</strong> <span>Associate Professor at École Centrale de Lyon</span></li>
