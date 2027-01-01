@@ -81,3 +81,5 @@ footer a { color:#fff; } footer span { margin-left:auto; }
 }
 @media (max-width:360px){ .bar { padding:8px 10px; column-gap:8px; } .brand { font-size:15px; } .tools { gap:4px; } .tool { font-size:11px; padding:3px 6px; } }
 .title .anim { margin-left:auto; }
+/* Écrans d'ordinateur : tout le site à 80 %. Changer les deux valeurs ensemble (0.8 et /0.8) ; supprimer le bloc pour revenir à 100 %. */
+@media (min-width:1000px){ html { zoom:0.8; } body { min-height:calc(100vh / 0.8); } }
