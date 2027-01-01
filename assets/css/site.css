@@ -83,3 +83,7 @@ footer a { color:#fff; } footer span { margin-left:auto; }
 .title .anim { margin-left:auto; }
 /* Ordinateur (souris ou pavé tactile) : tout le site à 80 %, quelle que soit la largeur de la fenêtre. Changer les deux valeurs ensemble. */
 @media (hover:hover) and (pointer:fine){ html { zoom:0.8; } body { min-height:calc(100vh / 0.8); } }
+/* Bandeau du haut et pied de page : même hauteur (sur une rangée de menu, puis sur deux). */
+.bar, footer { min-height:55px; }
+footer { padding-top:8px; padding-bottom:8px; row-gap:4px; align-items:center; align-content:center; }
+@media (max-width:1180px){ .bar, footer { min-height:91px; } }
