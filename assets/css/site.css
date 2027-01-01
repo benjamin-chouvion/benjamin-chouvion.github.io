@@ -67,7 +67,7 @@ footer a { color:#fff; } footer span { margin-left:auto; }
 .anim-B * { stroke-width:1.2; }
 @media (min-width:641px){ .home .prose p { text-align:justify; hyphens:auto; -webkit-hyphens:auto; } }
 @media (max-width:1180px){ .bar { grid-template-columns:1fr auto; grid-template-areas:"brand tools" "nav nav"; } .bar nav { justify-self:start; } }
-@media (max-width:640px){
+@media (max-width:640px) and (pointer:coarse){
   html { scroll-padding-top:130px; }
   .bar { padding:8px 14px; }
   .brand { font-size:17px; }
@@ -79,7 +79,7 @@ footer a { color:#fff; } footer span { margin-left:auto; }
   .title .heading { min-height:0; }
   .heading { gap:10px; }
 }
-@media (max-width:360px){ .bar { padding:8px 10px; column-gap:8px; } .brand { font-size:15px; } .tools { gap:4px; } .tool { font-size:11px; padding:3px 6px; } }
+@media (max-width:360px) and (pointer:coarse){ .bar { padding:8px 10px; column-gap:8px; } .brand { font-size:15px; } .tools { gap:4px; } .tool { font-size:11px; padding:3px 6px; } }
 .title .anim { margin-left:auto; }
-/* Écrans d'ordinateur : tout le site à 80 %. Changer les deux valeurs ensemble (0.8 et /0.8) ; supprimer le bloc pour revenir à 100 %. */
-@media (min-width:1000px){ html { zoom:0.8; } body { min-height:calc(100vh / 0.8); } }
+/* Ordinateur (souris ou pavé tactile) : tout le site à 80 %, quelle que soit la largeur de la fenêtre. Changer les deux valeurs ensemble. */
+@media (hover:hover) and (pointer:fine){ html { zoom:0.8; } body { min-height:calc(100vh / 0.8); } }
